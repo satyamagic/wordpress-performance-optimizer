@@ -1,0 +1,366 @@
+/**
+ * Performance Optimizer Admin Styles
+ *
+ * Styles for the plugin's admin interface.
+ * Uses WordPress native styles as base for consistency.
+ */
+
+/* Settings Page Container */
+.perfopt-settings {
+	max-width: 1200px;
+}
+
+.perfopt-settings h1 {
+	margin-bottom: 10px;
+}
+
+.perfopt-settings > p.description {
+	font-size: 14px;
+	margin-bottom: 30px;
+	color: #646970;
+}
+
+/* Section Styling */
+.perfopt-section {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 20px;
+	margin-bottom: 25px;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.perfopt-section h2 {
+	margin-top: 0;
+	margin-bottom: 5px;
+	font-size: 20px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.perfopt-section > p.description {
+	margin-top: 5px;
+	margin-bottom: 20px;
+	color: #646970;
+	font-size: 13px;
+}
+
+/* Form Table Adjustments */
+.perfopt-section .form-table {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+.perfopt-section .form-table th {
+	padding-left: 0;
+	font-weight: 600;
+	width: 220px;
+}
+
+.perfopt-section .form-table td {
+	padding-right: 0;
+}
+
+.perfopt-section .form-table p.description {
+	margin-top: 5px;
+	margin-bottom: 0;
+	font-size: 13px;
+	color: #646970;
+	font-style: italic;
+}
+
+.perfopt-section .form-table label {
+	display: block;
+	margin-bottom: 8px;
+}
+
+.perfopt-section .form-table label input[type="checkbox"] {
+	margin-right: 8px;
+}
+
+/* Diagnostics Panel */
+.perfopt-diagnostics {
+	background: #f8f9fa;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 25px;
+	margin-top: 30px;
+}
+
+.perfopt-diagnostics h2 {
+	margin-top: 0;
+	margin-bottom: 20px;
+	font-size: 20px;
+	color: #1d2327;
+}
+
+/* Stats Grid */
+.perfopt-stats-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 15px;
+	margin-bottom: 25px;
+}
+
+.perfopt-stat-box {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 20px;
+	text-align: center;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+	transition: all 0.2s ease;
+}
+
+.perfopt-stat-box:hover {
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+	transform: translateY(-2px);
+}
+
+.perfopt-stat-value {
+	font-size: 32px;
+	font-weight: 700;
+	color: #2271b1;
+	line-height: 1.2;
+	margin-bottom: 8px;
+}
+
+.perfopt-stat-label {
+	font-size: 13px;
+	color: #646970;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	font-weight: 600;
+}
+
+/* Recommendations */
+.perfopt-recommendations {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 20px;
+}
+
+.perfopt-recommendations h3 {
+	margin-top: 0;
+	margin-bottom: 15px;
+	font-size: 16px;
+	color: #1d2327;
+}
+
+.perfopt-recommendations ul {
+	margin: 0;
+	padding-left: 20px;
+}
+
+.perfopt-recommendations li {
+	margin-bottom: 10px;
+	line-height: 1.6;
+	color: #3c434a;
+	font-size: 14px;
+}
+
+.perfopt-recommendations li:last-child {
+	margin-bottom: 0;
+}
+
+/* Manual Cleanup Button */
+#perfopt-manual-cleanup {
+	margin-right: 10px;
+}
+
+#perfopt-cleanup-result {
+	display: inline-block;
+	margin-left: 10px;
+	font-weight: 600;
+	vertical-align: middle;
+}
+
+/* Success/Error Messages */
+.perfopt-message {
+	padding: 12px 15px;
+	border-left: 4px solid;
+	margin: 20px 0;
+	border-radius: 2px;
+}
+
+.perfopt-message.success {
+	background: #f0f6fc;
+	border-color: #00a32a;
+	color: #00a32a;
+}
+
+.perfopt-message.error {
+	background: #fcf0f1;
+	border-color: #d63638;
+	color: #d63638;
+}
+
+/* Settings Form Submit Button */
+.perfopt-settings .submit {
+	padding: 0;
+	margin-top: 10px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 782px) {
+	.perfopt-stats-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.perfopt-section .form-table th,
+	.perfopt-section .form-table td {
+		display: block;
+		width: 100%;
+		padding-left: 0;
+		padding-right: 0;
+	}
+
+	.perfopt-section .form-table th {
+		padding-bottom: 0;
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.perfopt-diagnostics {
+		padding: 15px;
+	}
+
+	.perfopt-stat-value {
+		font-size: 28px;
+	}
+
+	.perfopt-stat-label {
+		font-size: 12px;
+	}
+}
+
+/* WordPress Admin Color Scheme Compatibility */
+body.admin-color-sunrise .perfopt-stat-value {
+	color: #d1864a;
+}
+
+body.admin-color-ocean .perfopt-stat-value {
+	color: #738e96;
+}
+
+body.admin-color-midnight .perfopt-stat-value {
+	color: #e14d43;
+}
+
+body.admin-color-ectoplasm .perfopt-stat-value {
+	color: #a3b745;
+}
+
+body.admin-color-coffee .perfopt-stat-value {
+	color: #c7a589;
+}
+
+body.admin-color-blue .perfopt-stat-value {
+	color: #d9ab59;
+}
+
+body.admin-color-light .perfopt-stat-value {
+	color: #0085ba;
+}
+
+/* Loading State */
+.perfopt-loading {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+.perfopt-loading::after {
+	content: "";
+	display: inline-block;
+	width: 16px;
+	height: 16px;
+	border: 2px solid #2271b1;
+	border-top-color: transparent;
+	border-radius: 50%;
+	animation: perfopt-spin 0.6s linear infinite;
+	margin-left: 10px;
+	vertical-align: middle;
+}
+
+@keyframes perfopt-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+/* Toggle Switch Style (Optional Enhancement) */
+.perfopt-toggle {
+	position: relative;
+	display: inline-block;
+	width: 44px;
+	height: 24px;
+}
+
+.perfopt-toggle input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.perfopt-toggle-slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #ccc;
+	transition: 0.3s;
+	border-radius: 24px;
+}
+
+.perfopt-toggle-slider:before {
+	position: absolute;
+	content: "";
+	height: 18px;
+	width: 18px;
+	left: 3px;
+	bottom: 3px;
+	background-color: white;
+	transition: 0.3s;
+	border-radius: 50%;
+}
+
+.perfopt-toggle input:checked + .perfopt-toggle-slider {
+	background-color: #2271b1;
+}
+
+.perfopt-toggle input:checked + .perfopt-toggle-slider:before {
+	transform: translateX(20px);
+}
+
+/* Help Text */
+.perfopt-help-text {
+	background: #f0f6fc;
+	border-left: 4px solid #72aee6;
+	padding: 12px 15px;
+	margin: 15px 0;
+	font-size: 13px;
+	color: #3c434a;
+	border-radius: 2px;
+}
+
+.perfopt-help-text strong {
+	color: #1d2327;
+}
+
+/* Warning Box */
+.perfopt-warning {
+	background: #fcf9e8;
+	border-left: 4px solid #dba617;
+	padding: 12px 15px;
+	margin: 15px 0;
+	font-size: 13px;
+	color: #3c434a;
+	border-radius: 2px;
+}
+
+.perfopt-warning strong {
+	color: #1d2327;
+}
